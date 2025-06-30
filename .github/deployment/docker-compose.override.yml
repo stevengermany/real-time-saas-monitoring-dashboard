@@ -1,0 +1,10 @@
+# Override for EC2 production deployment - forces the 'edge' tag (latest build)
+services:
+  web:
+    image: ghcr.io/kontentwave/statuswatch-web:edge
+
+  worker:
+    image: ghcr.io/kontentwave/statuswatch-web:edge
+
+  beat:
+    image: ghcr.io/kontentwave/statuswatch-web:edge

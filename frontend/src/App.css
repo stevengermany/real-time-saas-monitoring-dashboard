@@ -1,0 +1,30 @@
+/* src/App.css */
+
+/* If you don't already have these in src/index.css, you can keep them here. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Page scaffold */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* Handy utility classes used by the demo */
+.container {
+  @apply max-w-3xl mx-auto p-6;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-md font-medium transition shadow-sm;
+}
+.btn-primary {
+  @apply bg-slate-900 text-white hover:bg-slate-800;
+}
+.btn-success {
+  @apply bg-emerald-600 text-white hover:bg-emerald-500;
+}

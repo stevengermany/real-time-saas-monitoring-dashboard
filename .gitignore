@@ -1,0 +1,94 @@
+# ---- python / django ----
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!backend/.env.mod
+!backend/.env.mod.example
+.mod-data/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+staticfiles/
+media/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# ---- node / vite ----
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.eslintcache
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+frontend/logs
+frontend/playwright-report/
+frontend/test-results/
+frontend/blob-report/
+*.tsbuildinfo
+
+# Vite env files (keep secrets out of git)
+frontend/.env
+frontend/.env.*
+
+
+# ---- tooling ----
+.idea/
+.DS_Store
+Thumbs.db
+
+# keep VS Code workspace files committed
+!.vscode/
+
+# ---- backend specific ----
+backend/celerybeat-schedule.dat
+
+# ---- documentation / diagnostics ----
+# Audit reports (optional - uncomment to keep local only)
+.github/docs/Audits/
+
+# Ignore logs everywhere EXCEPT .github/logs/
+logs/
+backend/logs/
+frontend/logs/
+*.log
+*.log.*
+# But keep diagnostic scripts in .github/logs/
+!.github/logs/
+!.github/logs/**
+
+# Temporary/backup files
+# Ignore ONLY root /scripts/ (private scripts with real IPs)
+/scripts/
+# But allow .github/deployment/diag-scripts/ (public templates)
+!.github/deployment/diag-scripts/
+
+*.tmp
+*.bak
+*.swp
+*~
+
+# Backend temp helpers
+backend/tmp/
+
+# Celery
+backend/celerybeat-schedule*
+# Coverage
+backend/coverage.json
+htmlcov/
+.coverage*
+
+coverage.json
+
+backend/celerybeat-schedule*
